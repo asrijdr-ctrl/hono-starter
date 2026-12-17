@@ -29,9 +29,9 @@
     "@hono/swagger-ui": "^0.5.3",
     "@hono/zod-openapi": "^1.2.0",
     "@hono/zod-validator": "^0.7.6",
-    "drizzle-orm": "^0.45.1",
-    "hono": "^4.11.4",
-    "zod": "^4.3.5"
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.13.27",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
